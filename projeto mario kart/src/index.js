@@ -9,7 +9,7 @@ const remiLabirinto = { Nome: "Remi (??/Labirinto)", HP: 15, VELOCIDADE: 3, QI: 
 const juan = { Nome: "Juan (ex-Henri)", HP: 12, VELOCIDADE: 4, QI: 3, PODER: 4 };
 
 // Lista de todos os personagens
-const personagens = [henry, aguiar, tucoColosso, mariaX, jasperMutilador, lenaFantasma, remiLabirinto, juan];
+const personagens = [tucoColosso, mariaX, jasperMutilador, lenaFantasma, remiLabirinto, juan];
 
 // 🎲 FUNÇÕES RPG
 function RollDice() {
